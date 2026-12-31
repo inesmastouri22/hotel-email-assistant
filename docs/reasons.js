@@ -1,15 +1,15 @@
 // Explains in plain words why the AI stopped, and what a person should do next.
 
 const GROUPS = [
-  { words: ["allerg", "doctor", "hospital", "ambulance", "injur", "hurt", "medic", "tablets", "insulin", "diabet", "wheelchair", "bed bugs", "arzt", "krankenhaus", "verletz", "medikament", "tabletten", "zöliakie", "rollstuhl", "bettwanzen"],
+  { words: ["allerg", "doctor", "hospital", "ambulance", "injur", "hurt", "medic", "tablets", "insulin", "diabet", "wheelchair", "bed bugs", "asthma", "inhaler", "arzt", "krankenhaus", "verletz", "medikament", "tabletten", "zöliakie", "rollstuhl", "bettwanzen"],
     title: "This is about someone's health", why: "A wrong answer could hurt the guest, so the AI does not write one.", next: "Check the facts with the kitchen, housekeeping or the manager, then reply yourself." },
-  { words: ["emergency", "smoke", "notfall", "rauch"],
+  { words: ["emergency", "notfall"],
     title: "This could be an emergency", why: "Someone may need help now. An automatic reply would lose time.", next: "Call or visit the guest now. Write the email later." },
   { words: ["lawyer", "legal", "anwalt"],
     title: "This is a legal matter", why: "Any sentence in the reply could be used later, so the AI does not write one.", next: "Pass it to the manager before anyone replies." },
   { words: ["police", "stolen", "fraud", "polizei", "gestohlen", "betrug"],
     title: "This could be a crime or fraud", why: "It needs checks that the AI cannot do.", next: "Pass it to the manager and check the payment or booking." },
-  { words: ["passport", "reisepass"],
+  { words: ["passport", "reisepass", "personalausweis"],
     title: "This is about an identity document", why: "It must only go back to the right person, and guests often need it fast.", next: "Look for it now and check who is asking before you send it." },
 ];
 

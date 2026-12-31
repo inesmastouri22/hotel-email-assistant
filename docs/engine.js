@@ -34,7 +34,8 @@ export function decide(text, vector, model) {
 
   const language = detectLanguage(text);
   const urgent = dot(model.urgent_weights, vector) + model.urgent_bias > 0;
-  const sensitiveByAI = dot(model.sensitive_weights, vector) + model.sensitive_bias > 0;
+  const sensitiveScore = 1 / (1 + Math.exp(-(dot(model.sensitive_weights, vector) + model.sensitive_bias)));
+  const sensitiveByAI = sensitiveScore >= model.sensitive_limit;
   const words = model.safety_words.filter((w) => text.toLowerCase().includes(w));
 
   const reasons = [];
@@ -44,5 +45,8 @@ export function decide(text, vector, model) {
   if (ranking[0].topic === "other") reasons.push({ code: "other" });
   if (ranking[0].p < model.confidence_limit) reasons.push({ code: "unsure" });
 
-  return { topic: ranking[0].topic, confidence: ranking[0].p, ranking, language, urgent, reasons, human: reasons.length > 0 };
+  const human = reasons.length > 0;
+  const risk = words.length > 0 || sensitiveByAI; // red alert
+  const check = !human && sensitiveScore >= model.check_limit; // softer note
+  return { topic: ranking[0].topic, confidence: ranking[0].p, ranking, language, urgent, reasons, human, risk, check };
 }
