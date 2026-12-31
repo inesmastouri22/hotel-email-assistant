@@ -1,0 +1,73 @@
+id,text,language,topic,urgent,sensitive
+1,"Hello, do you have a double room free from 12 to 15 March? We are two adults.",en,booking,no,no
+2,"I would like to reserve a family room for four nights in August, two adults and two kids.",en,booking,no,no
+3,"Hi, we are already on the train to Innsbruck and need a room for tonight. Is anything left?",en,booking,yes,no
+4,Could you send me an offer for 10 single rooms for our company retreat in October?,en,booking,no,no
+5,Is the suite with the mountain view still available for the first weekend of February?,en,booking,no,no
+6,We want to stay for Christmas week with half board. What would it cost for three people?,en,booking,no,no
+7,"Guten Tag, haben Sie vom 3. bis 7. Mai noch ein Doppelzimmer frei?",de,booking,no,no
+8,Ich möchte gerne ein Einzelzimmer für zwei Nächte im Juni reservieren.,de,booking,no,no
+9,Bitte senden Sie mir ein Angebot für ein Familienzimmer in den Semesterferien.,de,booking,no,no
+10,Wir stehen am Bahnhof und suchen für heute Nacht noch ein Zimmer. Haben Sie etwas frei?,de,booking,yes,no
+11,Was kostet eine Woche mit Frühstück für zwei Personen Ende Januar?,de,booking,no,no
+12,"Wir würden gerne wieder bei Ihnen buchen, am liebsten das gleiche Zimmer wie letztes Jahr.",de,booking,no,no
+13,I need to move my reservation from 4 April to 11 April. Is that possible?,en,change,no,no
+14,Unfortunately we have to cancel our stay in July. Please confirm the cancellation.,en,change,no,no
+15,Can we add one more night to our booking and leave on Monday instead of Sunday?,en,change,no,no
+16,Our flight was cancelled and we cannot arrive today. Please move our booking to tomorrow.,en,change,yes,no
+17,"One friend is not coming any more, so please change our triple room to a double room.",en,change,no,no
+18,I booked the wrong dates by mistake. Could you correct them to 20 to 23 September?,en,change,no,no
+19,Leider müssen wir unsere Reservierung für das Wochenende stornieren.,de,change,no,no
+20,Können wir unsere Buchung um eine Nacht verlängern?,de,change,no,no
+21,Ich möchte meinen Aufenthalt vom 10. auf den 17. August verschieben.,de,change,no,no
+22,Wir stecken im Stau und kommen heute erst nach Mitternacht an. Bitte halten Sie das Zimmer frei.,de,change,yes,no
+23,Bitte ändern Sie unsere Reservierung von zwei auf drei Personen.,de,change,no,no
+24,Ich habe mich beim Datum vertan. Können Sie die Buchung auf den 5. Oktober ändern?,de,change,no,no
+25,The room was dirty when we arrived and nobody came to clean it. We are very disappointed.,en,complaint,no,no
+26,The heating in our room is not working and it is freezing. Please send someone now.,en,complaint,yes,no
+27,The music from the bar kept us awake until two in the morning. This was not a relaxing stay.,en,complaint,no,no
+28,Your staff were rude and I want my money back. Otherwise my lawyer will contact you.,en,complaint,no,yes
+29,The breakfast was cold and the coffee machine was broken every day of our stay.,en,complaint,no,no
+30,My wife slipped on the wet stairs in your lobby and hurt her back. Nobody helped us.,en,complaint,yes,yes
+31,Das Zimmer war sehr laut und wir konnten kaum schlafen. Wir sind enttäuscht.,de,complaint,no,no
+32,In unserem Bad kommt nur kaltes Wasser. Bitte schicken Sie sofort jemanden.,de,complaint,yes,no
+33,Das WLAN hat die ganze Woche nicht funktioniert und niemand hat sich gekümmert.,de,complaint,no,no
+34,"Ich verlange eine volle Rückerstattung, sonst gehe ich zum Anwalt.",de,complaint,no,yes
+35,Die Handtücher waren schmutzig und der Teppich hatte Flecken.,de,complaint,no,no
+36,Mein Sohn hat sich am kaputten Bettgestell verletzt. Wer ist dafür verantwortlich?,de,complaint,yes,yes
+37,"What time is breakfast, and is it included in the room price?",en,question,no,no
+38,Do you have parking at the hotel and how much is it per day?,en,question,no,no
+39,Are dogs allowed in the rooms? We have a small and quiet one.,en,question,no,no
+40,How do we get from the airport to your hotel by bus?,en,question,no,no
+41,Is the sauna open in the evening and do we need to bring towels?,en,question,no,no
+42,My daughter has a severe nut allergy. Is the dinner tonight safe for her?,en,question,yes,yes
+43,Ab wann können wir am Anreisetag einchecken?,de,question,no,no
+44,Gibt es bei Ihnen einen Skiraum und einen Skibus zum Lift?,de,question,no,no
+45,Haben Sie ein Schwimmbad und ist es auch für Kinder geöffnet?,de,question,no,no
+46,Kann man bei Ihnen ein Elektroauto aufladen?,de,question,no,no
+47,Gibt es im Restaurant auch vegetarische Gerichte?,de,question,no,no
+48,Ich sitze im Rollstuhl. Ist das Hotel barrierefrei und gibt es einen Notrufknopf im Bad?,de,question,no,yes
+49,Could you please send me the invoice for my stay last week? I need it for my employer.,en,invoice,no,no
+50,The invoice shows my private address. Please add our company name and VAT number.,en,invoice,no,no
+51,I think I was charged twice for the minibar. Can you check my bill?,en,invoice,no,no
+52,"Which payment methods do you accept, and when is the deposit due?",en,invoice,no,no
+53,I lost my receipt from November. Can you email me a copy?,en,invoice,no,no
+54,There is a payment of 900 euros on my card that I never approved. Please explain this today.,en,invoice,yes,yes
+55,Bitte schicken Sie mir die Rechnung für unseren Aufenthalt per E-Mail.,de,invoice,no,no
+56,Auf der Rechnung fehlt unsere UID-Nummer. Können Sie das korrigieren?,de,invoice,no,no
+57,Die Ortstaxe wurde doppelt berechnet. Bitte prüfen Sie die Rechnung.,de,invoice,no,no
+58,Kann ich den Betrag auch per Überweisung bezahlen?,de,invoice,no,no
+59,Haben Sie meine Anzahlung schon erhalten?,de,invoice,no,no
+60,"Von meiner Kreditkarte wurde Geld abgebucht, obwohl ich nie bei Ihnen war. Das ist Betrug!",de,invoice,yes,yes
+61,I think I left my phone charger in room 204. Did you find it?,en,lost,no,no
+62,My son forgot his teddy bear in the bed. Could you send it to us by post?,en,lost,no,no
+63,Has anyone handed in a black wool scarf? I may have left it in the restaurant.,en,lost,no,no
+64,I left my passport in the room safe and my flight leaves in four hours. Please call me!,en,lost,yes,yes
+65,We checked out yesterday and forgot a blue jacket in the wardrobe.,en,lost,no,no
+66,Did housekeeping find a pair of glasses in room 12?,en,lost,no,no
+67,Ich habe meine Brille auf dem Nachttisch vergessen. Haben Sie sie gefunden?,de,lost,no,no
+68,Wurde bei Ihnen ein silberner Ohrring abgegeben?,de,lost,no,no
+69,Wir haben im Skiraum ein Paar Handschuhe liegen lassen.,de,lost,no,no
+70,Meine Medikamente liegen noch im Zimmer und ich brauche sie dringend heute.,de,lost,yes,yes
+71,Meine Tochter hat ihr Buch im Frühstücksraum vergessen. Können Sie es uns schicken?,de,lost,no,no
+72,Haben Sie in Zimmer 31 ein Ladekabel gefunden?,de,lost,no,no
