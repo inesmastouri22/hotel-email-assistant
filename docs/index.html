@@ -49,18 +49,18 @@
     <div id="result">
       <div id="empty">
         <h2>The answer appears here</h2>
-        <p>You will see the topic and a prepared reply. If the email is risky or unclear, a red alert tells you why a person must answer.</p>
+        <p>You will see the topic and a prepared reply. A red alert means the email is risky and a person must answer.</p>
       </div>
       <div id="shapes" aria-hidden="true" hidden><i></i><i></i><i></i><i></i></div>
       <div id="answer" hidden>
         <div id="alert" hidden>
-          <div class="alerthead"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3L30 28H2Z"/><path d="M16 12v8m0 3.5v.5"/></svg><div><p>Stopped. A person must answer.</p><h2 id="alerttitle" tabindex="-1"></h2></div></div>
+          <div class="alerthead"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3L30 28H2Z"/><path d="M16 12v8m0 3.5v.5"/></svg><div><p id="alertkicker"></p><h2 id="alerttitle" tabindex="-1"></h2></div></div>
           <div class="alertbody">
             <blockquote id="quote"></blockquote>
-            <dl><div><dt>Why it stopped</dt><dd id="why"></dd></div><div><dt>What to do now</dt><dd id="next"></dd></div></dl>
+            <dl><div><dt>Why</dt><dd id="why"></dd></div><div><dt>What to do now</dt><dd id="next"></dd></div></dl>
           </div>
         </div>
-        <div id="sorted" hidden><h2 id="verdict" tabindex="-1"></h2><p id="urgent" class="tag" hidden>Looks urgent. Answer this one first.</p></div>
+        <div id="sorted" hidden><h2 id="verdict" tabindex="-1"></h2><p id="urgent" class="tag" hidden>Looks urgent. Answer this one first.</p><p id="check" class="tag" hidden>Please check: this could be sensitive. Read the whole email before you reply.</p></div>
         <div id="draftbox">
           <label for="draft" id="draftlabel"></label>
           <textarea id="draft" rows="9"></textarea>
@@ -71,16 +71,18 @@
   </section>
 
   <section id="results" role="tabpanel" aria-labelledby="tab-results" hidden>
-    <h2>32 of the 33 emails it sorted alone were correct</h2>
-    <p>The test used 50 invented emails that the AI did not learn from. It passed the other 17 to a person, including all 7 sensitive ones.</p>
+    <h2>31 of the 32 emails it sorted alone were correct</h2>
+    <p>The first test used 50 invented emails. The AI passed the other 18 to a person, because they were sensitive, unclear or not from a guest.</p>
+    <h3>A harder safety test</h3>
+    <p>A second set has 50 new emails: 20 sensitive and 30 ordinary. The AI stopped 13 of the sensitive ones, marked 6 with “please check” and missed 1. It raised no false red alert. Of the 29 emails it sorted, 26 had the right topic.</p>
     <h3>Three methods, same 44 guest emails</h3>
     <div class="bars">
-      <div><span>Embeddings and classifier (used here)</span><b style="--w:91%" class="best">91%</b></div>
+      <div><span>Embeddings and classifier (used here)</span><b style="--w:95%" class="best">95%</b></div>
       <div><span>Small language model</span><b style="--w:66%">66%</b></div>
-      <div><span>Counting words</span><b style="--w:64%">64%</b></div>
+      <div><span>Counting words</span><b style="--w:57%">57%</b></div>
     </div>
     <h3>The mistake it made</h3>
-    <p>“The lift is stuck and my mother is still inside” went to lost items, with 80% confidence. High confidence is not the same as being right.</p>
+    <p>“We will take you to court over this holiday” was sorted as “change or cancel”, with 56% confidence and no warning. That is a legal threat, so a person should have seen it.</p>
   </section>
 
   <section id="how" role="tabpanel" aria-labelledby="tab-how" hidden>
@@ -88,7 +90,7 @@
     <ol>
       <li>A language model turns the email into 384 numbers that describe its meaning.</li>
       <li>A small classifier picks the topic and checks if the email is urgent or sensitive.</li>
-      <li>It stops if it is unsure, finds a safety word, or the email is not from a guest.</li>
+      <li>It stops if the email is risky, unclear or not from a guest. If it only suspects a risk, it asks you to check.</li>
       <li>Otherwise it prepares a reply. A person fills in the blanks and sends it.</li>
     </ol>
     <details><summary>Why does the AI not write the reply?</summary><p>A small language model was tested. Asked about a cat, it answered “Of course you can bring your cat!” without knowing the hotel's rules. Prepared replies cannot invent facts.</p></details>
