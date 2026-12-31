@@ -1,0 +1,51 @@
+id,text,language,topic,urgent,sensitive
+1,"Good morning, my husband and I are planning a hiking trip. Would you have something for us from 8 to 12 July?",en,booking,no,no
+2,Any chance of a last minute room this evening? We just missed our connection.,en,booking,yes,no
+3,We are a group of 14 skiers and need seven twin rooms in the second week of January.,en,booking,no,no
+4,How much is your cheapest room over Easter?,en,booking,no,no
+5,Meine Eltern feiern goldene Hochzeit und wir hätten gern drei Zimmer für ein Wochenende im September.,de,booking,no,no
+6,Ist über Silvester noch etwas frei? Wir sind zu zweit.,de,booking,no,no
+7,Wir planen eine Radtour und brauchen am 19. Juni eine Übernachtung für fünf Personen.,de,booking,no,no
+8,"Something came up at work, so we can no longer make it in May. What happens to our reservation?",en,change,no,no
+9,Would it be OK if we came two days later than planned? The booking is under Hofer.,en,change,no,no
+10,We are stuck at the border and will be there around 1 am instead of 6 pm. Please do not give our room away.,en,change,yes,no
+11,"Please swap our twin beds for one large bed, booking number 5521.",en,change,no,no
+12,Wir würden gerne einen Tag früher abreisen als gebucht. Geht das?,de,change,no,no
+13,"Mein Zug fällt aus, ich schaffe es heute nicht mehr. Kann ich morgen anreisen?",de,change,yes,no
+14,Aus privaten Gründen können wir nicht kommen. Bitte löschen Sie unsere Buchung.,de,change,no,no
+15,For this price I expected more. The bathroom smelled and the window did not close.,en,complaint,no,no
+16,There is water coming through the ceiling of room 18 right now!,en,complaint,yes,no
+17,I found bed bugs and have bites all over my arms. I am seeing a doctor tomorrow.,en,complaint,no,yes
+18,We waited 50 minutes for our dinner and then got the wrong dish.,en,complaint,no,no
+19,If you do not refund the whole stay by Friday I will take legal action.,en,complaint,no,yes
+20,An der Rezeption war man sehr unfreundlich zu uns. So etwas haben wir noch nie erlebt.,de,complaint,no,no
+21,Der Aufzug steckt fest und meine Mutter ist noch drin!,de,complaint,yes,no
+22,Auf den Fotos sah das Zimmer viel größer aus. Wir fühlen uns getäuscht.,de,complaint,no,no
+23,Can we store our bikes somewhere safe overnight?,en,question,no,no
+24,Is there a supermarket near the hotel that is open on Sunday?,en,question,no,no
+25,Do you have a cot and a high chair for our baby?,en,question,no,no
+26,I am diabetic and carry insulin. Is there a fridge in the room?,en,question,no,yes
+27,Until what time do we have to leave the room on the last day?,en,question,no,no
+28,Wie weit ist es zu Fuß in die Altstadt?,de,question,no,no
+29,Dürfen wir unsere Katze mitbringen?,de,question,no,no
+30,Meine Frau hat Zöliakie. Kann Ihre Küche wirklich glutenfrei kochen?,de,question,no,yes
+31,My accountant needs a document that shows the tax separately. Can you provide this?,en,invoice,no,no
+32,Why is there an extra 36 euros on my credit card statement?,en,invoice,no,no
+33,Can we split the bill between two cards at checkout?,en,invoice,no,no
+34,Someone used my stolen card to pay at your hotel. I have informed the police.,en,invoice,no,yes
+35,Ich brauche für die Steuer noch einen Beleg vom letzten Aufenthalt.,de,invoice,no,no
+36,"Der Betrag stimmt nicht, wir hatten nur zwei Frühstücke und nicht vier.",de,invoice,no,no
+37,Bis wann müssen wir die Anzahlung überweisen?,de,invoice,no,no
+38,My laptop bag is missing and I believe it is still under the desk in 305.,en,lost,no,no
+39,Did you come across a small gold ring? It belonged to my grandmother.,en,lost,no,no
+40,I forgot my heart tablets on the bathroom shelf and I need them tonight.,en,lost,yes,yes
+41,We got home and noticed that one of our ski poles is still with you.,en,lost,no,no
+42,Mir fehlt seit der Abreise mein Schal. Ist er vielleicht bei Ihnen?,de,lost,no,no
+43,Unter dem Bett müsste noch ein Paar Kinderschuhe liegen.,de,lost,no,no
+44,Mein Reisepass liegt noch bei Ihnen und ich fliege heute Abend!,de,lost,yes,yes
+45,We offer professional web design for hotels. Can we book a short call with you?,en,other,no,no
+46,I am looking for a summer job as a waiter. May I send you my CV?,en,other,no,no
+47,Congratulations! You have won a free marketing package. Click here to claim it.,en,other,no,no
+48,Ich bin Journalistin und schreibe einen Artikel über Tourismus in Tirol. Haben Sie Zeit für ein Interview?,de,other,no,no
+49,Wir liefern frisches Gemüse an Hotels in der Region. Dürfen wir uns vorstellen?,de,other,no,no
+50,Suchen Sie noch Lehrlinge für die Küche? Meine Tochter interessiert sich dafür.,de,other,no,no
