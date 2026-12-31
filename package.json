@@ -1,0 +1,7 @@
+{
+  "name": "hotel-email-assistant",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node tests/check_demo.js" },
+  "devDependencies": { "@huggingface/transformers": "4.4.0" }
+}

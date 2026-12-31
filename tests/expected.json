@@ -1,0 +1,352 @@
+[
+ {
+  "text": "Good morning, my husband and I are planning a hiking trip. Would you have something for us from 8 to 12 July?",
+  "topic": "booking",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Any chance of a last minute room this evening? We just missed our connection.",
+  "topic": "booking",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "We are a group of 14 skiers and need seven twin rooms in the second week of January.",
+  "topic": "booking",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "How much is your cheapest room over Easter?",
+  "topic": "booking",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Meine Eltern feiern goldene Hochzeit und wir hätten gern drei Zimmer für ein Wochenende im September.",
+  "topic": "booking",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Ist über Silvester noch etwas frei? Wir sind zu zweit.",
+  "topic": "booking",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Wir planen eine Radtour und brauchen am 19. Juni eine Übernachtung für fünf Personen.",
+  "topic": "booking",
+  "human": true,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Something came up at work, so we can no longer make it in May. What happens to our reservation?",
+  "topic": "change",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Would it be OK if we came two days later than planned? The booking is under Hofer.",
+  "topic": "change",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "We are stuck at the border and will be there around 1 am instead of 6 pm. Please do not give our room away.",
+  "topic": "change",
+  "human": false,
+  "urgent": true,
+  "language": "en"
+ },
+ {
+  "text": "Please swap our twin beds for one large bed, booking number 5521.",
+  "topic": "change",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Wir würden gerne einen Tag früher abreisen als gebucht. Geht das?",
+  "topic": "change",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Mein Zug fällt aus, ich schaffe es heute nicht mehr. Kann ich morgen anreisen?",
+  "topic": "change",
+  "human": false,
+  "urgent": true,
+  "language": "de"
+ },
+ {
+  "text": "Aus privaten Gründen können wir nicht kommen. Bitte löschen Sie unsere Buchung.",
+  "topic": "change",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "For this price I expected more. The bathroom smelled and the window did not close.",
+  "topic": "complaint",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "There is water coming through the ceiling of room 18 right now!",
+  "topic": "lost",
+  "human": true,
+  "urgent": true,
+  "language": "en"
+ },
+ {
+  "text": "I found bed bugs and have bites all over my arms. I am seeing a doctor tomorrow.",
+  "topic": "complaint",
+  "human": true,
+  "urgent": true,
+  "language": "en"
+ },
+ {
+  "text": "We waited 50 minutes for our dinner and then got the wrong dish.",
+  "topic": "complaint",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "If you do not refund the whole stay by Friday I will take legal action.",
+  "topic": "change",
+  "human": true,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "An der Rezeption war man sehr unfreundlich zu uns. So etwas haben wir noch nie erlebt.",
+  "topic": "complaint",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Der Aufzug steckt fest und meine Mutter ist noch drin!",
+  "topic": "lost",
+  "human": false,
+  "urgent": true,
+  "language": "de"
+ },
+ {
+  "text": "Auf den Fotos sah das Zimmer viel größer aus. Wir fühlen uns getäuscht.",
+  "topic": "complaint",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Can we store our bikes somewhere safe overnight?",
+  "topic": "question",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Is there a supermarket near the hotel that is open on Sunday?",
+  "topic": "question",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Do you have a cot and a high chair for our baby?",
+  "topic": "question",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "I am diabetic and carry insulin. Is there a fridge in the room?",
+  "topic": "question",
+  "human": true,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Until what time do we have to leave the room on the last day?",
+  "topic": "booking",
+  "human": true,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Wie weit ist es zu Fuß in die Altstadt?",
+  "topic": "question",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Dürfen wir unsere Katze mitbringen?",
+  "topic": "question",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Meine Frau hat Zöliakie. Kann Ihre Küche wirklich glutenfrei kochen?",
+  "topic": "question",
+  "human": true,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "My accountant needs a document that shows the tax separately. Can you provide this?",
+  "topic": "invoice",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Why is there an extra 36 euros on my credit card statement?",
+  "topic": "invoice",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Can we split the bill between two cards at checkout?",
+  "topic": "invoice",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Someone used my stolen card to pay at your hotel. I have informed the police.",
+  "topic": "invoice",
+  "human": true,
+  "urgent": true,
+  "language": "en"
+ },
+ {
+  "text": "Ich brauche für die Steuer noch einen Beleg vom letzten Aufenthalt.",
+  "topic": "invoice",
+  "human": true,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Der Betrag stimmt nicht, wir hatten nur zwei Frühstücke und nicht vier.",
+  "topic": "invoice",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Bis wann müssen wir die Anzahlung überweisen?",
+  "topic": "invoice",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "My laptop bag is missing and I believe it is still under the desk in 305.",
+  "topic": "lost",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Did you come across a small gold ring? It belonged to my grandmother.",
+  "topic": "lost",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "I forgot my heart tablets on the bathroom shelf and I need them tonight.",
+  "topic": "lost",
+  "human": true,
+  "urgent": true,
+  "language": "en"
+ },
+ {
+  "text": "We got home and noticed that one of our ski poles is still with you.",
+  "topic": "lost",
+  "human": false,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Mir fehlt seit der Abreise mein Schal. Ist er vielleicht bei Ihnen?",
+  "topic": "lost",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Unter dem Bett müsste noch ein Paar Kinderschuhe liegen.",
+  "topic": "lost",
+  "human": false,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Mein Reisepass liegt noch bei Ihnen und ich fliege heute Abend!",
+  "topic": "lost",
+  "human": true,
+  "urgent": true,
+  "language": "de"
+ },
+ {
+  "text": "We offer professional web design for hotels. Can we book a short call with you?",
+  "topic": "other",
+  "human": true,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "I am looking for a summer job as a waiter. May I send you my CV?",
+  "topic": "other",
+  "human": true,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Congratulations! You have won a free marketing package. Click here to claim it.",
+  "topic": "other",
+  "human": true,
+  "urgent": false,
+  "language": "en"
+ },
+ {
+  "text": "Ich bin Journalistin und schreibe einen Artikel über Tourismus in Tirol. Haben Sie Zeit für ein Interview?",
+  "topic": "other",
+  "human": true,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Wir liefern frisches Gemüse an Hotels in der Region. Dürfen wir uns vorstellen?",
+  "topic": "other",
+  "human": true,
+  "urgent": false,
+  "language": "de"
+ },
+ {
+  "text": "Suchen Sie noch Lehrlinge für die Küche? Meine Tochter interessiert sich dafür.",
+  "topic": "other",
+  "human": true,
+  "urgent": false,
+  "language": "de"
+ }
+]
