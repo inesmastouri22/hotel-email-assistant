@@ -2,7 +2,7 @@ pandas
 numpy
 matplotlib
 scikit-learn
-onnxruntime
+onnxruntime==1.31.1
 tokenizers
 huggingface_hub
 transformers
