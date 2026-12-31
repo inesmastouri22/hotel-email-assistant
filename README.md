@@ -6,7 +6,7 @@ AI that sorts hotel guest emails in English and German, prepares a reply, and **
 
 It runs in your browser. Your text never leaves your device, and there is no API key and no cost per email.
 
-![The demo: an email about a late arrival is sorted into "Change or cancel" and marked urgent](results/demo.png)
+![The demo stops at an email about an allergy: a red alert says why, and what a person should do now](results/demo.png)
 
 ## Results
 
