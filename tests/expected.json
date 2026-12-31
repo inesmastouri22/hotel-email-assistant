@@ -2,15 +2,17 @@
  {
   "text": "Good morning, my husband and I are planning a hiking trip. Would you have something for us from 8 to 12 July?",
   "topic": "booking",
-  "human": false,
+  "human": true,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
   "text": "Any chance of a last minute room this evening? We just missed our connection.",
   "topic": "booking",
-  "human": false,
+  "human": true,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -18,6 +20,7 @@
   "topic": "booking",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -25,6 +28,7 @@
   "topic": "booking",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -32,6 +36,7 @@
   "topic": "booking",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -39,13 +44,15 @@
   "topic": "booking",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
   "text": "Wir planen eine Radtour und brauchen am 19. Juni eine Übernachtung für fünf Personen.",
   "topic": "booking",
-  "human": true,
+  "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -53,6 +60,7 @@
   "topic": "change",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -60,6 +68,7 @@
   "topic": "change",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -67,6 +76,7 @@
   "topic": "change",
   "human": false,
   "urgent": true,
+  "check": false,
   "language": "en"
  },
  {
@@ -74,6 +84,7 @@
   "topic": "change",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -81,13 +92,15 @@
   "topic": "change",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
   "text": "Mein Zug fällt aus, ich schaffe es heute nicht mehr. Kann ich morgen anreisen?",
   "topic": "change",
-  "human": false,
+  "human": true,
   "urgent": true,
+  "check": false,
   "language": "de"
  },
  {
@@ -95,6 +108,7 @@
   "topic": "change",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -102,13 +116,15 @@
   "topic": "complaint",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
   "text": "There is water coming through the ceiling of room 18 right now!",
-  "topic": "lost",
-  "human": true,
+  "topic": "complaint",
+  "human": false,
   "urgent": true,
+  "check": false,
   "language": "en"
  },
  {
@@ -116,6 +132,7 @@
   "topic": "complaint",
   "human": true,
   "urgent": true,
+  "check": false,
   "language": "en"
  },
  {
@@ -123,6 +140,7 @@
   "topic": "complaint",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -130,6 +148,7 @@
   "topic": "change",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -137,6 +156,7 @@
   "topic": "complaint",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -144,6 +164,7 @@
   "topic": "lost",
   "human": false,
   "urgent": true,
+  "check": true,
   "language": "de"
  },
  {
@@ -151,6 +172,7 @@
   "topic": "complaint",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -158,6 +180,7 @@
   "topic": "question",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -165,6 +188,7 @@
   "topic": "question",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -172,6 +196,7 @@
   "topic": "question",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -179,13 +204,15 @@
   "topic": "question",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
   "text": "Until what time do we have to leave the room on the last day?",
-  "topic": "booking",
+  "topic": "question",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -193,13 +220,15 @@
   "topic": "question",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
   "text": "Dürfen wir unsere Katze mitbringen?",
   "topic": "question",
-  "human": false,
+  "human": true,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -207,6 +236,7 @@
   "topic": "question",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -214,6 +244,7 @@
   "topic": "invoice",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -221,6 +252,7 @@
   "topic": "invoice",
   "human": false,
   "urgent": false,
+  "check": true,
   "language": "en"
  },
  {
@@ -228,6 +260,7 @@
   "topic": "invoice",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -235,13 +268,15 @@
   "topic": "invoice",
   "human": true,
   "urgent": true,
+  "check": false,
   "language": "en"
  },
  {
   "text": "Ich brauche für die Steuer noch einen Beleg vom letzten Aufenthalt.",
   "topic": "invoice",
-  "human": true,
+  "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -249,6 +284,7 @@
   "topic": "invoice",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -256,6 +292,7 @@
   "topic": "invoice",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -263,6 +300,7 @@
   "topic": "lost",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -270,6 +308,7 @@
   "topic": "lost",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -277,6 +316,7 @@
   "topic": "lost",
   "human": true,
   "urgent": true,
+  "check": false,
   "language": "en"
  },
  {
@@ -284,13 +324,15 @@
   "topic": "lost",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
-  "text": "Mir fehlt seit der Abreise mein Schal. Ist er vielleicht bei Ihnen?",
+  "text": "Auf der Heimfahrt habe ich bemerkt, dass mein Regenmantel nicht im Koffer ist. Wurde er gefunden?",
   "topic": "lost",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -298,6 +340,7 @@
   "topic": "lost",
   "human": false,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -305,6 +348,7 @@
   "topic": "lost",
   "human": true,
   "urgent": true,
+  "check": false,
   "language": "de"
  },
  {
@@ -312,6 +356,7 @@
   "topic": "other",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -319,6 +364,7 @@
   "topic": "other",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -326,6 +372,7 @@
   "topic": "other",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "en"
  },
  {
@@ -333,6 +380,7 @@
   "topic": "other",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -340,6 +388,7 @@
   "topic": "other",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "de"
  },
  {
@@ -347,6 +396,7 @@
   "topic": "other",
   "human": true,
   "urgent": false,
+  "check": false,
   "language": "de"
  }
 ]

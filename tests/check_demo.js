@@ -14,7 +14,7 @@ for (const row of expected) {
   // Tiny rounding differences can flip an email that sits exactly on the confidence limit.
   const onTheLimit = Math.abs(answer.confidence - model.confidence_limit) < 0.01;
   if (onTheLimit) console.log("On the limit:", answer.confidence.toFixed(3), row.text);
-  const same = answer.topic === row.topic && (answer.human === row.human || onTheLimit) && answer.urgent === row.urgent && answer.language === row.language;
+  const same = answer.topic === row.topic && (answer.human === row.human || onTheLimit) && answer.urgent === row.urgent && answer.check === row.check && answer.language === row.language;
   if (!same) { failed++; console.log("Different:", row, answer.topic, answer.human, answer.urgent, answer.language, answer.confidence); }
 }
 console.log(`${expected.length - failed} of ${expected.length} emails give the same answer as the notebook`);
