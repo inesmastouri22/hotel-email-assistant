@@ -14,34 +14,46 @@ Tested on 50 synthetic emails that the model did not learn from:
 
 | | |
 |---|---|
-| Sorted by the AI alone | 33 of 50 |
-| Correct among those | **32 of 33** |
+| Sorted by the AI alone | 32 of 50 |
+| Correct among those | **31 of 32** |
 | Sensitive emails sent to a human (health, legal, fraud) | 7 of 7 |
 | Adverts and job requests sent to a human | 6 of 6 |
 
+### A harder safety test
+
+The first version raised a red alert for a lost scarf. It also looked for "rauch" (smoke) and found it inside the harmless German word "b**rauch**e" (need). So I wrote a second test with 50 new emails, scored the old version, and then improved the model. The scarf email became a training example, and a new email replaced it in the first test.
+
+| 20 sensitive and 30 ordinary emails | First version | Now |
+|---|---|---|
+| False red alerts | 6 of 30 | **0 of 30** |
+| Sensitive: stopped, a human must answer | 14 of 20 | 13 of 20 |
+| Sensitive: marked "please check" | not available | 6 of 20 |
+| Sensitive: missed with no warning | 6 of 20 | **1 of 20** |
+
+Of the 29 emails it sorted in this test, 26 had the right topic.
+
 ### Is a language model better?
 
-![Accuracy: embeddings and classifier 91%, small LLM 66%, word counting 64%](results/method_comparison.png)
+![Accuracy: embeddings and classifier 95%, small LLM 66%, word counting 57%](results/method_comparison.png)
 
 Not a small one. A 1.5B-parameter LLM was less accurate and invented hotel rules. Asked "May we bring our cat?", it answered "Of course you can!" without knowing the hotel. So the demo uses a small classifier and prepared replies with blanks for a person to fill in.
 
-The comparison has a limit: the classifier learned from 151 emails and the LLM saw 7 examples. A large cloud LLM was not tested.
+The comparison has a limit: the classifier learned from 234 emails and the LLM saw 7 examples. A large cloud LLM was not tested.
 
 ### Where it failed
 
-> "Der Aufzug steckt fest und meine Mutter ist noch drin!"
-> (The lift is stuck and my mother is still inside!)
+> "We will take you to court over this holiday."
 
-The AI marked it urgent, but filed it under **lost items** with 80% confidence and did not ask a human. High confidence is not the same as being right.
+The AI sorted it as **change or cancel** with 56% confidence and no warning. It is a legal threat, so a person should have seen it.
 
 ## How it works
 
 1. An embedding model (`multilingual-e5-small`) turns the email into 384 numbers that describe its meaning.
 2. A small classifier picks the topic and checks if the email is urgent or sensitive.
 3. The email goes to a human if the AI is unsure, the topic is sensitive, a safety word appears, or it is not a guest email.
-4. Otherwise the AI suggests a prepared reply in the right language.
+4. Otherwise the AI suggests a prepared reply in the right language. If it only suspects a risk, it adds a "please check" note.
 
-The confidence limit was chosen with the training emails only, not with the test emails.
+All limits were chosen with the training emails only, not with the test emails.
 
 ## Run it yourself
 
@@ -63,7 +75,7 @@ npm test
 
 - The emails are synthetic and were written with AI help. Real emails are longer and messier.
 - The same author made the emails, labels and safety words, so the safety result is probably too optimistic.
-- After a first run sent too many emails to a human, more training emails were added. The test emails were never used for training.
+- More training emails were added after looking at test mistakes, and the model was rebuilt a few times. No email is in both training and test, but the tests are no longer fully independent. A fair next step is a new test written by someone else.
 - It only knows English and German.
 - Before real use, it needs a test on real, anonymised emails with hotel staff.
 
