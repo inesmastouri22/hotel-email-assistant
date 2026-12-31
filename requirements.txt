@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+onnxruntime
+tokenizers
+huggingface_hub
+transformers
+torch
+jupyter
