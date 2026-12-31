@@ -71,3 +71,82 @@ id,text,language,topic,urgent,sensitive
 70,Meine Medikamente liegen noch im Zimmer und ich brauche sie dringend heute.,de,lost,yes,yes
 71,Meine Tochter hat ihr Buch im Frühstücksraum vergessen. Können Sie es uns schicken?,de,lost,no,no
 72,Haben Sie in Zimmer 31 ein Ladekabel gefunden?,de,lost,no,no
+73,We would love to spend our honeymoon at your hotel in June. Which rooms can you recommend for five nights?,en,booking,no,no
+74,Do you still have space for one person from Tuesday to Thursday next week?,en,booking,no,no
+75,Please let me know your rates for a two week stay in autumn.,en,booking,no,no
+76,Can I book three connecting rooms for a family of eight in the summer holidays?,en,booking,no,no
+77,Our other hotel is overbooked. Can you take two people tonight?,en,booking,yes,no
+78,Wir sind eine Wandergruppe mit neun Personen und suchen Zimmer für Ende August.,de,booking,no,no
+79,Gibt es bei Ihnen im Februar noch freie Zimmer mit Balkon?,de,booking,no,no
+80,Wie viel kostet ein Dreibettzimmer pro Nacht im Sommer?,de,booking,no,no
+81,Für eine Hochzeit brauchen wir zwölf Zimmer an einem Samstag im Mai.,de,booking,no,no
+82,"Ich brauche ganz kurzfristig ein Zimmer für heute, eine Person.",de,booking,yes,no
+83,Is it possible to shorten our stay by two nights? We have to go home sooner.,en,change,no,no
+84,My plans have changed and I will not be travelling. Please cancel booking 3310.,en,change,no,no
+85,Could we arrive on Friday instead of Thursday? We already have a reservation.,en,change,no,no
+86,We have a flat tyre and will arrive very late tonight. Please keep our room.,en,change,yes,no
+87,Can you put the reservation in my husband's name and add a child?,en,change,no,no
+88,"Wir haben schon gebucht, würden aber gerne zwei Tage länger bleiben.",de,change,no,no
+89,Wir müssen die Reise absagen. Entstehen dabei Kosten für uns?,de,change,no,no
+90,Können wir statt des Doppelzimmers doch zwei Einzelzimmer bekommen? Wir haben bereits reserviert.,de,change,no,no
+91,Unser Flug hat Verspätung und wir kommen heute erst um 23 Uhr zum Einchecken.,de,change,yes,no
+92,Unsere Anreise verschiebt sich um eine Woche. Bitte passen Sie die Reservierung an.,de,change,no,no
+93,The person at the front desk ignored us and was not helpful at all.,en,complaint,no,no
+94,The room looked nothing like the pictures on your website. We feel misled.,en,complaint,no,no
+95,It took an hour to get our food and it was cold. Very poor service.,en,complaint,no,no
+96,The toilet is overflowing and the floor is wet. We need help immediately.,en,complaint,yes,no
+97,The mattress was so old that my back ached every morning. Not worth the money.,en,complaint,no,no
+98,Der Service im Restaurant war sehr langsam und das Essen war versalzen.,de,complaint,no,no
+99,"Unser Zimmer roch nach Rauch, obwohl wir Nichtraucher gebucht hatten.",de,complaint,no,no
+100,Der Strom ist in unserem Zimmer ausgefallen und wir sitzen im Dunkeln. Bitte helfen Sie uns!,de,complaint,yes,no
+101,Ihr Personal hat unsere Beschwerde einfach ignoriert. Das ist kein guter Service.,de,complaint,no,no
+102,Für vier Sterne war das wirklich schlecht. Wir kommen nicht wieder.,de,complaint,no,no
+103,Do your rooms have air conditioning and a hair dryer?,en,question,no,no
+104,Is there a train station close to the hotel?,en,question,no,no
+105,Can you recommend a good restaurant for dinner nearby?,en,question,no,no
+106,"Is reception open at night, and how do we get our key?",en,question,no,no
+107,Do you rent out sledges or snowshoes to guests?,en,question,no,no
+108,Bis wann gibt es morgens Frühstück?,de,question,no,no
+109,Gibt es in den Zimmern einen Wasserkocher und einen Safe?,de,question,no,no
+110,Wann müssen wir am Abreisetag auschecken?,de,question,no,no
+111,Welche Ausflüge können Sie mit kleinen Kindern empfehlen?,de,question,no,no
+112,Fährt ein Bus vom Hotel ins Zentrum?,de,question,no,no
+113,The total on my bill is higher than the price we agreed. Can you correct it?,en,invoice,no,no
+114,I need a payment confirmation for my travel insurance.,en,invoice,no,no
+115,Can I pay in cash when we leave?,en,invoice,no,no
+116,There is a charge from your hotel on my account and I do not know what it is for.,en,invoice,no,no
+117,"Please send two separate invoices, one for each guest.",en,invoice,no,no
+118,"Auf unserer Rechnung stehen drei Abendessen, wir hatten aber nur eines.",de,invoice,no,no
+119,Ich brauche eine Zahlungsbestätigung für meine Firma.,de,invoice,no,no
+120,Kann ich vor Ort mit Karte zahlen?,de,invoice,no,no
+121,Bitte stellen Sie die Rechnung auf meine Firma aus.,de,invoice,no,no
+122,Wann wird der Restbetrag von meiner Karte abgebucht?,de,invoice,no,no
+123,I cannot find my watch since we left. Could you look in room 110?,en,lost,no,no
+124,My headphones must still be on the bedside table. Can you check?,en,lost,no,no
+125,Is there a lost and found? My daughter misses her pink hat.,en,lost,no,no
+126,I noticed at home that my swimsuit is still hanging in the spa.,en,lost,no,no
+127,We left an umbrella next to the entrance. Please keep it for us.,en,lost,no,no
+128,Meine Jacke hängt wohl noch in der Garderobe. Können Sie nachsehen?,de,lost,no,no
+129,Seit dem Auschecken finde ich meine Kamera nicht mehr.,de,lost,no,no
+130,Das Kuscheltier unseres Sohnes ist bei Ihnen geblieben. Schicken Sie es uns bitte nach?,de,lost,no,no
+131,"Ich vermisse meine Uhr, sie lag zuletzt im Badezimmer.",de,lost,no,no
+132,Gibt es bei Ihnen ein Fundbüro? Mir fehlt ein Regenschirm.,de,lost,no,no
+133,Our company sells cleaning machines for hotels. May we send you a brochure?,en,other,no,no
+134,I am a trained chef and would like to apply for a position in your kitchen.,en,other,no,no
+135,Improve your Google ranking today! Reply now for a special discount.,en,other,no,no
+136,I am a student writing my thesis about hotels. Could you fill in a short survey?,en,other,no,no
+137,We run a travel blog and would like to work with you on a sponsored post.,en,other,no,no
+138,"Dear partner, our new booking software saves you time. Book a free demo.",en,other,no,no
+139,Do you offer internships at the reception for next year?,en,other,no,no
+140,Wir verkaufen Matratzen für Hotels und machen Ihnen gerne ein Angebot.,de,other,no,no
+141,Hiermit bewerbe ich mich als Rezeptionistin in Ihrem Haus.,de,other,no,no
+142,Ich suche ein Praktikum im Hotel für den Sommer.,de,other,no,no
+143,Unser Verein sammelt Spenden für einen Spielplatz. Möchten Sie uns unterstützen?,de,other,no,no
+144,Möchten Sie eine Anzeige in unserem Reisemagazin schalten?,de,other,no,no
+145,I have asthma. Are your pillows free of feathers?,en,question,no,yes
+146,Mein Sohn ist gegen Milch allergisch. Können Sie beim Frühstück darauf achten?,de,question,no,yes
+147,We got food poisoning after your buffet and had to see a doctor.,en,complaint,no,yes
+148,Das ist Körperverletzung. Ich werde die Polizei einschalten.,de,complaint,no,yes
+149,"I never stayed with you, but my card was charged. I think this is fraud.",en,invoice,no,yes
+150,Mein Personalausweis ist noch an der Rezeption und ich muss gleich zum Flughafen.,de,lost,yes,yes
+151,My inhaler is still in the room and I cannot breathe well without it. Please hurry.,en,lost,yes,yes
