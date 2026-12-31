@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotel email assistant</title>
+<meta name="description" content="Paste a hotel guest email. AI sorts it, or tells you why a person should answer. Runs in your browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231f5f68'/><circle cx='16' cy='11' r='5' fill='none' stroke='white' stroke-width='3'/><path d='M16 16v10m0-4h5' stroke='white' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Hotel email assistant</h1>
+    <p>Paste an email from a hotel guest. The AI puts it in the right pigeonhole, or hands it to a person.</p>
+  </header>
+
+  <div class="desk">
+    <section class="write">
+      <label for="email">Guest email, English or German</label>
+      <textarea id="email" rows="7" maxlength="2000" placeholder="Write or paste your own text here"></textarea>
+      <div class="actions">
+        <button id="go" class="primary">Sort this email</button>
+        <span id="status" role="status"></span>
+      </div>
+      <progress id="progress" max="100" value="0" hidden></progress>
+      <p class="small">Your text stays on your device. The first run downloads the AI model (about 150 MB).</p>
+      <p class="tryline">Or start from an example:</p>
+      <div id="examples"></div>
+    </section>
+
+    <section class="rack" aria-label="Pigeonholes">
+      <div id="slots"></div>
+      <div id="human" class="slot human"><span class="name">A person answers</span><span class="hint">health, legal, fraud, adverts, or the AI is unsure</span></div>
+    </section>
+  </div>
+
+  <section id="result" hidden>
+    <h2 id="verdict" tabindex="-1"></h2>
+    <ul id="reasons"></ul>
+    <div id="draftbox">
+      <label for="draft">Prepared reply. Fill in the [blanks] before sending.</label>
+      <textarea id="draft" rows="11"></textarea>
+      <button id="copy">Copy reply</button>
+    </div>
+  </section>
+
+  <section class="facts">
+    <h2>How well does it work?</h2>
+    <p>Tested on 50 invented emails that it did not learn from:</p>
+    <dl>
+      <div><dt>32 of 33</dt><dd>correct among the emails it sorted alone</dd></div>
+      <div><dt>17 of 50</dt><dd>passed to a person</dd></div>
+      <div><dt>7 of 7</dt><dd>sensitive emails passed to a person</dd></div>
+    </dl>
+    <p>Its one mistake: it filed “the lift is stuck and my mother is still inside” under lost items. The test is small, so real emails will be harder.</p>
+    <p><a href="https://github.com/inesmastouri22/hotel-email-assistant">Code, data and notebook on GitHub</a>. Made by <a href="https://github.com/inesmastouri22">Ines Mastouri</a>.</p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
