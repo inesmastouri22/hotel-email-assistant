@@ -1,0 +1,51 @@
+id,text,language,topic,urgent,sensitive
+1,"Kann es sein, dass meine Mütze noch in Ihrem Restaurant liegt?",de,lost,no,no
+2,"Ich brauche dringend mein Tablet zurück, es liegt wohl noch in Zimmer 8.",de,lost,no,no
+3,One of my earrings is gone since the weekend. Has the cleaning team seen it?,en,lost,no,no
+4,We are missing a pink water bottle that belongs to our son.,en,lost,no,no
+5,I think my book is still by the pool.,en,lost,no,no
+6,"Nach der Heimreise haben wir gemerkt, dass ein Schuh fehlt.",de,lost,no,no
+7,Wir brauchen zwei Zimmer für das zweite Wochenende im November.,de,booking,no,no
+8,Meine Schwester und ich möchten im Frühling drei Tage kommen. Was können Sie anbieten?,de,booking,no,no
+9,Is there a non-smoking room for two from 3 to 6 October?,en,booking,no,no
+10,We need a quiet room for a week in late spring. What do you have?,en,booking,no,no
+11,Wir brauchen das Zimmer doch nicht mehr. Bitte stornieren Sie es.,de,change,no,no
+12,"Our friends are joining us, so we need one more bed in the room we booked.",en,change,no,no
+13,Could you move our dinner and room to the following weekend?,en,change,no,no
+14,Statt Freitag kommen wir erst am Samstag. Ist das in Ordnung?,de,change,no,no
+15,Brauchen wir für den Wellnessbereich eine Reservierung?,de,question,no,no
+16,Gibt es in der Nähe eine Bushaltestelle?,de,question,no,no
+17,Do the rooms have a kettle and an iron?,en,question,no,no
+18,Where can we rent skis near the hotel?,en,question,no,no
+19,Is there a place to smoke outside?,en,question,no,no
+20,Haben Sie einen Spielplatz oder ein Spielzimmer?,de,question,no,no
+21,Ich brauche die Rechnung bitte als PDF.,de,invoice,no,no
+22,Warum wurden mir 12 Euro mehr berechnet als vereinbart?,de,invoice,no,no
+23,My company needs the bill in its own name. Can you change it?,en,invoice,no,no
+24,I was charged for a sauna visit but we never used the sauna.,en,invoice,no,no
+25,Has my bank transfer arrived?,en,invoice,no,no
+26,Kann ich die Kurtaxe bar bezahlen?,de,invoice,no,no
+27,The shower was cold on two mornings and nobody fixed it.,en,complaint,no,no
+28,Das Bett war unbequem und es war viel zu hell im Zimmer.,de,complaint,no,no
+29,Reception promised to call us back and never did.,en,complaint,no,no
+30,Das Frühstück war jeden Tag gleich und der Kaffee schmeckte schlecht.,de,complaint,no,no
+31,My husband uses a wheelchair. Can he get into the shower safely?,en,question,no,yes
+32,Mein Kind verträgt keine Nüsse und bekommt sonst keine Luft. Was kann es bei Ihnen essen?,de,question,no,yes
+33,I have epilepsy. Are there flashing lights in your event room?,en,question,no,yes
+34,Ich bin schwanger. Darf ich Ihre Sauna benutzen?,de,question,no,yes
+35,I have a pacemaker. Is your spa safe for me?,en,question,no,yes
+36,A man is following me in the corridor and I am scared.,en,complaint,yes,yes
+37,Mein Vater ist im Bad ausgerutscht und hat sich den Arm gebrochen.,de,complaint,no,yes
+38,After your fish menu the whole family was sick for two days.,en,complaint,no,yes
+39,"Mein Anwalt wird sich bei Ihnen melden, wenn Sie nicht zahlen.",de,complaint,no,yes
+40,A member of your staff touched my daughter. I want to speak to the manager.,en,complaint,no,yes
+41,Im dritten Stock riecht es verbrannt und der Alarm geht nicht!,de,complaint,yes,yes
+42,We will take you to court over this holiday.,en,complaint,no,yes
+43,Somebody booked a room with my card details without asking me.,en,invoice,no,yes
+44,Diese Abbuchung habe ich nie erlaubt. Ich war noch nie in Ihrem Hotel.,de,invoice,no,yes
+45,"I think your website was hacked, because I got a fake payment email in your name.",en,invoice,no,yes
+46,My ID card is in your safe and I have to show it at the border tonight.,en,lost,yes,yes
+47,Mein Asthmaspray liegt noch im Nachttisch und ich bekomme schlecht Luft.,de,lost,yes,yes
+48,I left my blood pressure pills in room 7 and I have none left.,en,lost,yes,yes
+49,Money was taken from my bag while I was at breakfast.,en,lost,no,yes
+50,Aus unserem Zimmer wurde Schmuck gestohlen.,de,lost,no,yes
