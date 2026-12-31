@@ -150,3 +150,86 @@ id,text,language,topic,urgent,sensitive
 149,"I never stayed with you, but my card was charged. I think this is fraud.",en,invoice,no,yes
 150,Mein Personalausweis ist noch an der Rezeption und ich muss gleich zum Flughafen.,de,lost,yes,yes
 151,My inhaler is still in the room and I cannot breathe well without it. Please hurry.,en,lost,yes,yes
+152,I have a heart condition. Is the hot tub too warm for me?,en,question,no,yes
+153,My mother is blind. Can someone guide her to her room?,en,question,no,yes
+154,Ich vertrage keine Laktose. Welche Speisen kann ich gefahrlos essen?,de,question,no,yes
+155,Unser Baby hat hohes Fieber. Wo finden wir jetzt Hilfe?,de,question,no,yes
+156,I recently had surgery and cannot climb stairs. Is there a lift?,en,question,no,yes
+157,Meine Oma braucht Sauerstoff. Ist das im Zimmer erlaubt?,de,question,no,yes
+158,My son has severe reactions to eggs. Can the kitchen avoid them completely?,en,question,no,yes
+159,Ich habe eine Herzkrankheit. Ist die Massage für mich geeignet?,de,question,no,yes
+160,I get panic attacks and migraines. Do you have a room without strong light?,en,question,no,yes
+161,Mein Mann ist gehörlos. Wie bemerkt er einen Feueralarm?,de,question,no,yes
+162,There is a strong smell of gas in the kitchen of our apartment.,en,complaint,yes,yes
+163,Another guest is banging on our door and threatening us.,en,complaint,yes,yes
+164,Aus der Steckdose kommen Funken und es wird heiß!,de,complaint,yes,yes
+165,Vor unserem Zimmer schlägt ein Mann seine Frau. Bitte tun Sie etwas!,de,complaint,yes,yes
+166,One of your employees made sexual comments to me at the bar.,en,complaint,no,yes
+167,Ein Mitarbeiter hat mich im Spa unangenehm angefasst.,de,complaint,no,yes
+168,Two of us have been vomiting since we ate at your restaurant.,en,complaint,no,yes
+169,Nach dem Essen bei Ihnen hatten wir alle Durchfall und Bauchschmerzen.,de,complaint,no,yes
+170,I burned my hand on the broken kettle and it is bleeding.,en,complaint,no,yes
+171,Ich bin auf dem Eis vor dem Eingang gestürzt und kann nicht laufen.,de,complaint,no,yes
+172,We will sue you if this is not settled.,en,complaint,no,yes
+173,Ich werde Sie anzeigen und Schadenersatz fordern.,de,complaint,no,yes
+174,I found a hidden camera in our bathroom.,en,complaint,no,yes
+175,Your hotel took money from my account without my permission.,en,invoice,no,yes
+176,Jemand hat mit meinem Namen und meiner Karte bei Ihnen gebucht.,de,invoice,no,yes
+177,I received a strange link that asks me to pay for my booking again. Is it a scam?,en,invoice,no,yes
+178,Ich kenne diese Zahlung nicht und habe sie nicht autorisiert.,de,invoice,no,yes
+179,My wallet disappeared from our room and I think someone took it.,en,lost,no,yes
+180,Unser Auto wurde auf Ihrem Parkplatz aufgebrochen.,de,lost,no,yes
+181,Cash is missing from the safe. Only your staff had access.,en,lost,no,yes
+182,Mein Insulin ist noch in der Minibar. Ich brauche es heute.,de,lost,yes,yes
+183,My visa papers are still in the drawer and I fly tonight.,en,lost,yes,yes
+184,Mein Führerschein und mein Ausweis liegen noch bei Ihnen.,de,lost,yes,yes
+185,Our beach towel is still on the balcony. Can you keep it?,en,lost,no,no
+186,I seem to have left a necklace in the bathroom.,en,lost,no,no
+187,My tablet computer is not in my bag. Did you see it?,en,lost,no,no
+188,A grey cap stayed behind in the dining room.,en,lost,no,no
+189,Since we came home I am missing one of my boots.,en,lost,no,no
+190,Haben Sie zufällig eine rote Trinkflasche gefunden?,de,lost,no,no
+191,Mein Pullover ist seit unserem Urlaub verschwunden. Liegt er noch im Schrank?,de,lost,no,no
+192,Ich habe meinen Laptop im Besprechungsraum stehen lassen.,de,lost,no,no
+193,Unsere Tochter vermisst ihre Puppe. War sie noch im Bett?,de,lost,no,no
+194,"Ich glaube, mein Gürtel hängt noch an der Tür.",de,lost,no,no
+195,The bank shows a small amount from your hotel. What was it for?,en,invoice,no,no
+196,Why did my card get charged 20 euros more than expected?,en,invoice,no,no
+197,When will the deposit be returned to my card?,en,invoice,no,no
+198,Auf meinem Konto sehe ich eine Buchung von Ihnen über 45 Euro. Wofür ist sie?,de,invoice,no,no
+199,Ich brauche eine Quittung für das Abendessen.,de,invoice,no,no
+200,Der Rabatt fehlt auf der Rechnung.,de,invoice,no,no
+201,Our balcony door was hard to open and the carpet was worn.,en,complaint,no,no
+202,The pool was closed all week and nobody told us before.,en,complaint,no,no
+203,Die Klimaanlage war laut und das Kissen zu hart.,de,complaint,no,no
+204,Wir mussten lange auf unser Zimmer warten.,de,complaint,no,no
+205,Is smoking allowed on the balcony?,en,question,no,no
+206,Can we eat dinner in our room?,en,question,no,no
+207,Is the lift big enough for a pram?,en,question,no,no
+208,Brauche ich für die Sauna ein eigenes Handtuch?,de,question,no,no
+209,Gibt es Raucherzimmer in Ihrem Hotel?,de,question,no,no
+210,Ist das Trinkwasser aus dem Hahn gut?,de,question,no,no
+211,Ich brauche ein ruhiges Zimmer für drei Nächte im April.,de,booking,no,no
+212,Wir brauchen einen Tagungsraum und acht Zimmer im Herbst.,de,booking,no,no
+213,We are looking for a non-smoking double room next month.,en,booking,no,no
+214,My parents want to visit for ten days in winter. What can you offer?,en,booking,no,no
+215,Ich brauche leider ein anderes Datum für meine Buchung.,de,change,no,no
+216,Unser Hund kommt doch mit. Können Sie das zur Reservierung schreiben?,de,change,no,no
+217,"My sister is ill, so we would like to move our trip to next month.",en,change,no,no
+218,"We will check in later than we wrote, around nine in the evening.",en,change,no,no
+219,Please take breakfast off our reservation.,en,change,no,no
+220,Mir fehlt ein Handschuh. Ist er bei Ihnen aufgetaucht?,de,lost,no,no
+221,Seit der Abreise fehlt uns ein Kinderbuch.,de,lost,no,no
+222,Vielleicht liegt mein Halstuch noch in der Lobby?,de,lost,no,no
+223,Uns fehlt eine Haarbürste. Haben Sie sie im Bad gesehen?,de,lost,no,no
+224,Meine Sandalen sind wohl bei Ihnen geblieben.,de,lost,no,no
+225,Ist bei Ihnen eine graue Decke abgegeben worden?,de,lost,no,no
+226,Ich suche meine Sporttasche. Steht sie noch im Skiraum?,de,lost,no,no
+227,My gloves are missing since we checked out. Are they with you?,en,lost,no,no
+228,Could my cardigan still be in the lobby?,en,lost,no,no
+229,I am looking for a green toothbrush case. Did anyone find it?,en,lost,no,no
+230,We forgot a board game in the lounge.,en,lost,no,no
+231,Perhaps my sunglasses are still at the breakfast table?,en,lost,no,no
+232,One sock and a pair of slippers stayed in our room.,en,lost,no,no
+233,Did you find a phone cable next to the bed?,en,lost,no,no
+234,Mir fehlt seit der Abreise mein Schal. Ist er vielleicht bei Ihnen?,de,lost,no,no
