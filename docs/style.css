@@ -73,6 +73,7 @@ progress { width: 100%; height: 10px; margin-top: 6px; accent-color: var(--gold)
 .slot.human { grid-column: 1 / -1; min-height: 84px; }
 .slot.human.here { background: var(--red); }
 .slot.human.here span { color: #fff; }
+.slot.human.here.calm { background: var(--slot); }
 #marker { position: absolute; left: 0; top: 0; border: 3px solid var(--gold); border-radius: 6px; pointer-events: none; }
 #marker.red { border-color: #fff; }
 #marker svg { position: absolute; right: 9px; top: 11px; width: 34px; }
@@ -88,14 +89,19 @@ progress { width: 100%; height: 10px; margin-top: 6px; accent-color: var(--gold)
 #empty p { margin-top: 8px; max-width: 62ch; }
 #shapes i { display: block; height: 16px; border-radius: 4px; background: var(--line); margin-bottom: 14px; }
 #shapes i:nth-child(1) { width: 40%; height: 28px; } #shapes i:nth-child(3) { width: 85%; } #shapes i:nth-child(4) { width: 60%; }
-.tag { display: inline-block; margin-top: 10px; padding: 4px 12px; background: var(--on-gold); color: var(--gold); font-weight: 600; border-radius: 5px; }
+.tag { display: block; width: fit-content; margin-top: 10px; padding: 4px 12px; background: var(--on-gold); color: var(--gold); font-weight: 600; border-radius: 5px; }
 .alerthead { display: flex; gap: 18px; align-items: center; background: var(--red); color: #fff; padding: 20px 24px; }
 .alerthead p { font-weight: 600; }
 .alerthead svg { flex: none; width: 48px; }
 .alerthead path { fill: #fff; stroke: #fff; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
 .alerthead path + path { stroke: var(--red); }
+.calm .alerthead { background: var(--blue); }
+.calm .alerthead path { fill: var(--gold); stroke: var(--gold); }
+.calm .alerthead path + path { stroke: var(--blue); }
 .alertbody { background: var(--red-soft); padding: 20px 24px; }
 blockquote { margin: 0 0 18px; font-size: 19px; max-width: 58ch; white-space: pre-line; overflow-wrap: anywhere; }
+.calm .alertbody { background: var(--card); }
+.calm .alertbody dt { color: var(--accent-text); }
 mark { background: var(--red); color: #fff; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
 .alertbody dl { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 0; }
 dt { font-weight: 700; color: var(--red-text); } dd { margin: 2px 0 0; max-width: 48ch; }

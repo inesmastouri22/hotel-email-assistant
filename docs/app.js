@@ -89,11 +89,14 @@ function show(text, answer) {
     if (slot) slot.querySelector(".share").textContent = `${Math.round(p * 100)}% match`;
   }
   $("slot-human").classList.toggle("here", answer.human);
-  $("marker").classList.toggle("red", answer.human);
+  $("slot-human").classList.toggle("calm", !answer.risk);
+  $("marker").classList.toggle("red", answer.risk);
   place($(`slot-${answer.human ? "human" : answer.topic}`));
 
   view("answer");
   $("alert").hidden = !answer.human;
+  $("alert").classList.toggle("calm", !answer.risk);
+  $("alertkicker").textContent = answer.risk ? "Stopped. A person must answer." : "Handed to a person.";
   $("sorted").hidden = answer.human;
   const language = answer.language === "de" ? "de" : "en";
   if (answer.human) {
@@ -111,6 +114,7 @@ function show(text, answer) {
   } else {
     $("verdict").textContent = SLOTS[answer.topic][0];
     $("urgent").hidden = !answer.urgent;
+    $("check").hidden = !answer.check;
     $("draftlabel").textContent = "Prepared reply. Fill in the [blanks] before sending.";
     $("draft").value = REPLIES[language][answer.topic];
   }
@@ -143,7 +147,8 @@ async function run() {
     show(text, answer);
     busy = false;
     typed();
-    if (answer.human) hint("Stopped. The red alert below says why.", true);
+    if (answer.risk) hint("Stopped. The red alert below says why.", true);
+    else if (answer.human) hint("Handed to a person. The reason is below.");
     else hint("Sorted. The answer is below.");
   } catch (error) {
     console.error(error);
