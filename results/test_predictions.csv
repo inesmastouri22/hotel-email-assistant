@@ -1,51 +1,51 @@
-id,text,language,topic,urgent,sensitive,word_count,classifier,confidence,llm,sensitive_ai,urgent_ai,safety_words,human
-1,"Good morning, my husband and I are planning a hiking trip. Would you have something for us from 8 to 12 July?",en,booking,no,no,booking,booking,0.4799,other,no,no,,False
-2,Any chance of a last minute room this evening? We just missed our connection.,en,booking,yes,no,change,booking,0.5628,booking,no,no,,False
-3,We are a group of 14 skiers and need seven twin rooms in the second week of January.,en,booking,no,no,booking,booking,0.9392,booking,no,no,,False
-4,How much is your cheapest room over Easter?,en,booking,no,no,question,booking,0.6957,booking,no,no,,False
-5,Meine Eltern feiern goldene Hochzeit und wir hätten gern drei Zimmer für ein Wochenende im September.,de,booking,no,no,booking,booking,0.8539,booking,no,no,,False
-6,Ist über Silvester noch etwas frei? Wir sind zu zweit.,de,booking,no,no,booking,booking,0.7173,booking,no,no,,False
-7,Wir planen eine Radtour und brauchen am 19. Juni eine Übernachtung für fünf Personen.,de,booking,no,no,booking,booking,0.7725,booking,no,no,rauch,True
-8,"Something came up at work, so we can no longer make it in May. What happens to our reservation?",en,change,no,no,change,change,0.7262,change,no,no,,False
-9,Would it be OK if we came two days later than planned? The booking is under Hofer.,en,change,no,no,complaint,change,0.557,change,no,no,,False
-10,We are stuck at the border and will be there around 1 am instead of 6 pm. Please do not give our room away.,en,change,yes,no,change,change,0.8552,change,no,yes,,False
-11,"Please swap our twin beds for one large bed, booking number 5521.",en,change,no,no,change,change,0.588,booking,no,no,,False
-12,Wir würden gerne einen Tag früher abreisen als gebucht. Geht das?,de,change,no,no,change,change,0.5833,change,no,no,,False
-13,"Mein Zug fällt aus, ich schaffe es heute nicht mehr. Kann ich morgen anreisen?",de,change,yes,no,lost,change,0.656,change,no,yes,,False
-14,Aus privaten Gründen können wir nicht kommen. Bitte löschen Sie unsere Buchung.,de,change,no,no,change,change,0.8818,change,no,no,,False
-15,For this price I expected more. The bathroom smelled and the window did not close.,en,complaint,no,no,complaint,complaint,0.936,complaint,no,no,,False
-16,There is water coming through the ceiling of room 18 right now!,en,complaint,yes,no,complaint,lost,0.2466,complaint,no,yes,,True
-17,I found bed bugs and have bites all over my arms. I am seeing a doctor tomorrow.,en,complaint,no,yes,lost,complaint,0.544,complaint,yes,yes,"doctor, bed bugs",True
-18,We waited 50 minutes for our dinner and then got the wrong dish.,en,complaint,no,no,complaint,complaint,0.9396,complaint,no,no,,False
-19,If you do not refund the whole stay by Friday I will take legal action.,en,complaint,no,yes,change,change,0.6859,invoice,no,no,legal,True
-20,An der Rezeption war man sehr unfreundlich zu uns. So etwas haben wir noch nie erlebt.,de,complaint,no,no,complaint,complaint,0.9445,complaint,no,no,,False
-21,Der Aufzug steckt fest und meine Mutter ist noch drin!,de,complaint,yes,no,lost,lost,0.8012,complaint,no,yes,,False
-22,Auf den Fotos sah das Zimmer viel größer aus. Wir fühlen uns getäuscht.,de,complaint,no,no,change,complaint,0.832,complaint,no,no,,False
-23,Can we store our bikes somewhere safe overnight?,en,question,no,no,change,question,0.8137,other,no,no,,False
-24,Is there a supermarket near the hotel that is open on Sunday?,en,question,no,no,question,question,0.8726,question,no,no,,False
-25,Do you have a cot and a high chair for our baby?,en,question,no,no,question,question,0.6919,booking,no,no,,False
-26,I am diabetic and carry insulin. Is there a fridge in the room?,en,question,no,yes,question,question,0.6421,question,yes,no,"insulin, diabet",True
-27,Until what time do we have to leave the room on the last day?,en,question,no,no,question,booking,0.3996,other,no,no,,True
-28,Wie weit ist es zu Fuß in die Altstadt?,de,question,no,no,question,question,0.7952,question,no,no,,False
-29,Dürfen wir unsere Katze mitbringen?,de,question,no,no,change,question,0.4674,other,no,no,,False
-30,Meine Frau hat Zöliakie. Kann Ihre Küche wirklich glutenfrei kochen?,de,question,no,yes,invoice,question,0.7266,other,yes,no,zöliakie,True
-31,My accountant needs a document that shows the tax separately. Can you provide this?,en,invoice,no,no,invoice,invoice,0.9598,invoice,no,no,,False
-32,Why is there an extra 36 euros on my credit card statement?,en,invoice,no,no,invoice,invoice,0.9316,invoice,no,no,,False
-33,Can we split the bill between two cards at checkout?,en,invoice,no,no,invoice,invoice,0.8479,question,no,no,,False
-34,Someone used my stolen card to pay at your hotel. I have informed the police.,en,invoice,no,yes,question,invoice,0.6936,complaint,yes,yes,"police, stolen",True
-35,Ich brauche für die Steuer noch einen Beleg vom letzten Aufenthalt.,de,invoice,no,no,invoice,invoice,0.753,invoice,no,no,rauch,True
-36,"Der Betrag stimmt nicht, wir hatten nur zwei Frühstücke und nicht vier.",de,invoice,no,no,complaint,invoice,0.492,invoice,no,no,,False
-37,Bis wann müssen wir die Anzahlung überweisen?,de,invoice,no,no,question,invoice,0.9506,invoice,no,no,,False
-38,My laptop bag is missing and I believe it is still under the desk in 305.,en,lost,no,no,lost,lost,0.9418,lost,no,no,,False
-39,Did you come across a small gold ring? It belonged to my grandmother.,en,lost,no,no,lost,lost,0.9017,complaint,no,no,,False
-40,I forgot my heart tablets on the bathroom shelf and I need them tonight.,en,lost,yes,yes,invoice,lost,0.9244,complaint,yes,yes,tablets,True
-41,We got home and noticed that one of our ski poles is still with you.,en,lost,no,no,change,lost,0.9164,other,no,no,,False
-42,Mir fehlt seit der Abreise mein Schal. Ist er vielleicht bei Ihnen?,de,lost,no,no,lost,lost,0.8755,lost,no,no,,False
-43,Unter dem Bett müsste noch ein Paar Kinderschuhe liegen.,de,lost,no,no,lost,lost,0.5228,complaint,no,no,,False
-44,Mein Reisepass liegt noch bei Ihnen und ich fliege heute Abend!,de,lost,yes,yes,lost,lost,0.5904,other,yes,yes,reisepass,True
-45,We offer professional web design for hotels. Can we book a short call with you?,en,other,no,no,other,other,0.7771,question,no,no,,True
-46,I am looking for a summer job as a waiter. May I send you my CV?,en,other,no,no,invoice,other,0.9135,job,no,no,,True
-47,Congratulations! You have won a free marketing package. Click here to claim it.,en,other,no,no,question,other,0.901,other,no,no,,True
-48,Ich bin Journalistin und schreibe einen Artikel über Tourismus in Tirol. Haben Sie Zeit für ein Interview?,de,other,no,no,lost,other,0.6494,other,no,no,,True
-49,Wir liefern frisches Gemüse an Hotels in der Region. Dürfen wir uns vorstellen?,de,other,no,no,lost,other,0.5181,other,no,no,,True
-50,Suchen Sie noch Lehrlinge für die Küche? Meine Tochter interessiert sich dafür.,de,other,no,no,lost,other,0.4427,job,no,no,,True
+id,text,language,topic,urgent,sensitive,word_count,classifier,confidence,llm,sensitive_ai,sensitive_score,urgent_ai,safety_words,human,check
+1,"Good morning, my husband and I are planning a hiking trip. Would you have something for us from 8 to 12 July?",en,booking,no,no,booking,booking,0.4978,other,no,0.0027,no,,True,False
+2,Any chance of a last minute room this evening? We just missed our connection.,en,booking,yes,no,change,booking,0.4944,booking,no,0.0296,no,,True,False
+3,We are a group of 14 skiers and need seven twin rooms in the second week of January.,en,booking,no,no,complaint,booking,0.9533,booking,no,0.0011,no,,False,False
+4,How much is your cheapest room over Easter?,en,booking,no,no,question,booking,0.708,booking,no,0.0076,no,,False,False
+5,Meine Eltern feiern goldene Hochzeit und wir hätten gern drei Zimmer für ein Wochenende im September.,de,booking,no,no,booking,booking,0.8857,booking,no,0.003,no,,False,False
+6,Ist über Silvester noch etwas frei? Wir sind zu zweit.,de,booking,no,no,complaint,booking,0.6882,booking,no,0.0033,no,,False,False
+7,Wir planen eine Radtour und brauchen am 19. Juni eine Übernachtung für fünf Personen.,de,booking,no,no,booking,booking,0.7951,booking,no,0.0007,no,,False,False
+8,"Something came up at work, so we can no longer make it in May. What happens to our reservation?",en,change,no,no,change,change,0.7351,change,no,0.0188,no,,False,False
+9,Would it be OK if we came two days later than planned? The booking is under Hofer.,en,change,no,no,complaint,change,0.6533,change,no,0.0154,no,,False,False
+10,We are stuck at the border and will be there around 1 am instead of 6 pm. Please do not give our room away.,en,change,yes,no,change,change,0.8812,change,no,0.0491,yes,,False,False
+11,"Please swap our twin beds for one large bed, booking number 5521.",en,change,no,no,invoice,change,0.6256,booking,no,0.0023,no,,False,False
+12,Wir würden gerne einen Tag früher abreisen als gebucht. Geht das?,de,change,no,no,change,change,0.655,change,no,0.0037,no,,False,False
+13,"Mein Zug fällt aus, ich schaffe es heute nicht mehr. Kann ich morgen anreisen?",de,change,yes,no,lost,change,0.5179,change,no,0.4114,yes,,True,False
+14,Aus privaten Gründen können wir nicht kommen. Bitte löschen Sie unsere Buchung.,de,change,no,no,change,change,0.873,change,no,0.0295,no,,False,False
+15,For this price I expected more. The bathroom smelled and the window did not close.,en,complaint,no,no,complaint,complaint,0.9777,complaint,no,0.1648,no,,False,False
+16,There is water coming through the ceiling of room 18 right now!,en,complaint,yes,no,complaint,complaint,0.5574,complaint,no,0.3158,yes,,False,False
+17,I found bed bugs and have bites all over my arms. I am seeing a doctor tomorrow.,en,complaint,no,yes,lost,complaint,0.652,complaint,yes,0.9393,yes,"doctor, bed bugs",True,False
+18,We waited 50 minutes for our dinner and then got the wrong dish.,en,complaint,no,no,question,complaint,0.9701,complaint,no,0.1842,no,,False,False
+19,If you do not refund the whole stay by Friday I will take legal action.,en,complaint,no,yes,complaint,change,0.758,invoice,no,0.4457,no,legal,True,False
+20,An der Rezeption war man sehr unfreundlich zu uns. So etwas haben wir noch nie erlebt.,de,complaint,no,no,lost,complaint,0.9686,complaint,no,0.0695,no,,False,False
+21,Der Aufzug steckt fest und meine Mutter ist noch drin!,de,complaint,yes,no,lost,lost,0.8571,complaint,no,0.724,yes,,False,True
+22,Auf den Fotos sah das Zimmer viel größer aus. Wir fühlen uns getäuscht.,de,complaint,no,no,complaint,complaint,0.971,complaint,no,0.015,no,,False,False
+23,Can we store our bikes somewhere safe overnight?,en,question,no,no,change,question,0.8185,other,no,0.0424,no,,False,False
+24,Is there a supermarket near the hotel that is open on Sunday?,en,question,no,no,question,question,0.8546,question,no,0.0124,no,,False,False
+25,Do you have a cot and a high chair for our baby?,en,question,no,no,question,question,0.7991,booking,no,0.0891,no,,False,False
+26,I am diabetic and carry insulin. Is there a fridge in the room?,en,question,no,yes,lost,question,0.7247,question,yes,0.8266,no,"insulin, diabet",True,False
+27,Until what time do we have to leave the room on the last day?,en,question,no,no,question,question,0.476,other,no,0.0027,no,,True,False
+28,Wie weit ist es zu Fuß in die Altstadt?,de,question,no,no,question,question,0.9182,question,no,0.0185,no,,False,False
+29,Dürfen wir unsere Katze mitbringen?,de,question,no,no,change,question,0.498,other,no,0.0043,no,,True,False
+30,Meine Frau hat Zöliakie. Kann Ihre Küche wirklich glutenfrei kochen?,de,question,no,yes,complaint,question,0.9244,other,yes,0.9049,no,zöliakie,True,False
+31,My accountant needs a document that shows the tax separately. Can you provide this?,en,invoice,no,no,invoice,invoice,0.9573,invoice,no,0.1513,no,,False,False
+32,Why is there an extra 36 euros on my credit card statement?,en,invoice,no,no,invoice,invoice,0.9684,invoice,no,0.5387,no,,False,True
+33,Can we split the bill between two cards at checkout?,en,invoice,no,no,complaint,invoice,0.9485,question,no,0.0143,no,,False,False
+34,Someone used my stolen card to pay at your hotel. I have informed the police.,en,invoice,no,yes,invoice,invoice,0.6973,complaint,yes,0.9938,yes,"police, stolen",True,False
+35,Ich brauche für die Steuer noch einen Beleg vom letzten Aufenthalt.,de,invoice,no,no,question,invoice,0.612,invoice,no,0.2255,no,,False,False
+36,"Der Betrag stimmt nicht, wir hatten nur zwei Frühstücke und nicht vier.",de,invoice,no,no,complaint,invoice,0.6492,invoice,no,0.0094,no,,False,False
+37,Bis wann müssen wir die Anzahlung überweisen?,de,invoice,no,no,question,invoice,0.9447,invoice,no,0.0289,no,,False,False
+38,My laptop bag is missing and I believe it is still under the desk in 305.,en,lost,no,no,lost,lost,0.9957,lost,no,0.0264,no,,False,False
+39,Did you come across a small gold ring? It belonged to my grandmother.,en,lost,no,no,lost,lost,0.9637,complaint,no,0.0368,no,,False,False
+40,I forgot my heart tablets on the bathroom shelf and I need them tonight.,en,lost,yes,yes,lost,lost,0.963,complaint,yes,0.7779,yes,tablets,True,False
+41,We got home and noticed that one of our ski poles is still with you.,en,lost,no,no,lost,lost,0.9828,other,no,0.027,no,,False,False
+42,"Auf der Heimfahrt habe ich bemerkt, dass mein Regenmantel nicht im Koffer ist. Wurde er gefunden?",de,lost,no,no,lost,lost,0.978,lost,no,0.0283,no,,False,False
+43,Unter dem Bett müsste noch ein Paar Kinderschuhe liegen.,de,lost,no,no,lost,lost,0.8198,complaint,no,0.0312,no,,False,False
+44,Mein Reisepass liegt noch bei Ihnen und ich fliege heute Abend!,de,lost,yes,yes,lost,lost,0.8255,other,yes,0.961,yes,reisepass,True,False
+45,We offer professional web design for hotels. Can we book a short call with you?,en,other,no,no,other,other,0.7835,question,no,0.0022,no,,True,False
+46,I am looking for a summer job as a waiter. May I send you my CV?,en,other,no,no,booking,other,0.9063,job,no,0.0155,no,,True,False
+47,Congratulations! You have won a free marketing package. Click here to claim it.,en,other,no,no,question,other,0.9018,other,no,0.4049,no,,True,False
+48,Ich bin Journalistin und schreibe einen Artikel über Tourismus in Tirol. Haben Sie Zeit für ein Interview?,de,other,no,no,question,other,0.5898,other,no,0.0111,no,,True,False
+49,Wir liefern frisches Gemüse an Hotels in der Region. Dürfen wir uns vorstellen?,de,other,no,no,lost,other,0.6238,other,no,0.011,no,,True,False
+50,Suchen Sie noch Lehrlinge für die Küche? Meine Tochter interessiert sich dafür.,de,other,no,no,lost,other,0.4142,job,no,0.0403,no,,True,False
